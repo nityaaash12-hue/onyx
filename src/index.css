@@ -1,0 +1,50 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    color-scheme: dark;
+  }
+
+  html {
+    background-color: #070709;
+    color: #ECEEF2;
+    font-family: 'Inter', system-ui, sans-serif;
+    scroll-behavior: smooth;
+  }
+
+  body {
+    overflow-x: hidden;
+    background-color: #070709;
+  }
+}
+
+/* Subtle engineered noise & hairline utilities */
+.onyx-surface {
+  background: radial-gradient(circle at 50% 0%, rgba(255, 255, 255, 0.03), transparent 65%), #0B0B0E;
+}
+
+.onyx-plate {
+  background: linear-gradient(180deg, rgba(22, 24, 31, 0.72) 0%, rgba(11, 11, 14, 0.92) 100%);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.onyx-hairline {
+  border-color: rgba(255, 255, 255, 0.08);
+}
+
+/* Custom sleek scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #070709;
+}
+::-webkit-scrollbar-thumb {
+  background: #22252E;
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #FF5A1F;
+}
